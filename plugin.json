@@ -1,0 +1,19 @@
+{
+ "metadata":{
+  "author":"Hannakun",
+  "description":"extension list"
+ },
+ "data":[
+  {
+   "name":"Novel543",
+   "author":"Hannakun",
+   "path":"https://raw.githubusercontent.com/Hannakun-arch/Hannakunnn/main/novel543-plugin.zip",
+   "version":1,
+   "source":"https://www.novel543.com",
+   "icon":"https://raw.githubusercontent.com/Hannakun-arch/Hannakunnn/main/icon.png",
+   "description":"Novel543 source",
+   "type":"chinese_novel",
+   "locale":"zh-CN"
+  }
+ ]
+}
